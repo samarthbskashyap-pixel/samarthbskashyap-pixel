@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-<text x="0" y="42" font-size="44" font-weight="600" fill="#f0f6fc">–</text>
+<text x="0" y="42" font-size="44" font-weight="600" fill="#f0f6fc">4</text>
 <text x="0" y="70" font-size="17" fill="#9198a1">contributions this year</text>
-<text x="250" y="42" font-size="44" font-weight="600" fill="#f0f6fc">–</text>
+<text x="250" y="42" font-size="44" font-weight="600" fill="#f0f6fc">1</text>
 <text x="250" y="70" font-size="17" fill="#9198a1">day streak now</text>
-<text x="420" y="42" font-size="44" font-weight="600" fill="#f0f6fc">–</text>
+<text x="420" y="42" font-size="44" font-weight="600" fill="#f0f6fc">1</text>
 <text x="420" y="70" font-size="17" fill="#9198a1">day longest streak</text>
 <rect x="0.0" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="11.3" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
@@ -46,7 +46,7 @@
 <rect x="430.2" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="441.5" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="452.8" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
-<rect x="464.2" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
+<rect x="464.2" y="102.0" width="8.3" height="84.0" rx="1.5" fill="#2dd4bf"/>
 <rect x="475.5" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="486.8" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="498.1" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
@@ -57,5 +57,5 @@
 <rect x="554.7" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="566.0" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
 <rect x="577.4" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
-<rect x="588.7" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#3d444d"/>
+<rect x="588.7" y="155.3" width="8.3" height="30.7" rx="1.5" fill="#2dd4bf"/>
 </svg>
