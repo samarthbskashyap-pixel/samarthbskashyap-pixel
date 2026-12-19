@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Samarth" width="100%">
-</picture>
+<img src="assets/header.svg" alt="Samarth" width="100%">
 
 First-year Computer Science student. I build with **Python** and I'm learning **C**.
 
@@ -23,7 +20,4 @@ Pick a career goal, rate your skills, and see exactly what's missing. Then learn
 
 ### Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="GitHub contributions in the past year, current streak and longest streak" width="100%">
-</picture>
+<img src="assets/stats.svg" alt="GitHub contributions in the past year, current streak and longest streak" width="100%">

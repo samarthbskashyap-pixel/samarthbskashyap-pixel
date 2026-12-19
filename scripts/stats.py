@@ -1,16 +1,15 @@
 """Draws the activity card on my profile. Runs daily from GitHub Actions.
 
 It asks GitHub for my contribution calendar, works out the streaks,
-and saves one SVG for light mode and one for dark mode.
+and saves the card as an SVG. The colours are mid-tones on purpose,
+so the card is readable on both light and dark GitHub themes.
 """
 import json
 import os
 import urllib.request
 
-THEMES = {
-    "light": {"text": "#1f2328", "muted": "#59636e", "bar": "#0f766e", "empty": "#d1d9e0"},
-    "dark": {"text": "#f0f6fc", "muted": "#9198a1", "bar": "#2dd4bf", "empty": "#3d444d"},
-}
+ACCENT = "#0d9488"
+MUTED = "#737c87"
 FONT = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 QUERY = """query($login: String!) {
@@ -52,27 +51,26 @@ def streaks(days):
     return current, longest
 
 
-def draw(theme, numbers, weekly):
-    c = THEMES[theme]
+def draw(numbers, weekly):
     labels = ["contributions this year", "day streak now", "day longest streak"]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" font-family="{FONT}">']
     for x, number, label in zip((0, 250, 420), numbers, labels):
-        parts.append(f'<text x="{x}" y="42" font-size="44" font-weight="600" fill="{c["text"]}">{number}</text>')
-        parts.append(f'<text x="{x}" y="70" font-size="17" fill="{c["muted"]}">{label}</text>')
+        parts.append(f'<text x="{x}" y="42" font-size="44" font-weight="600" fill="{ACCENT}">{number}</text>')
+        parts.append(f'<text x="{x}" y="70" font-size="17" fill="{MUTED}">{label}</text>')
     top = max(weekly, default=0) or 1
     step = 600 / max(len(weekly), 1)
     for i, total in enumerate(weekly):
         height = 4 + 80 * total / top if total else 3
-        colour = c["bar"] if total else c["empty"]
+        colour = ACCENT if total else MUTED
+        opacity = 1 if total else 0.4
         parts.append(f'<rect x="{i * step:.1f}" y="{186 - height:.1f}" width="{step - 3:.1f}" '
-                     f'height="{height:.1f}" rx="1.5" fill="{colour}"/>')
+                     f'height="{height:.1f}" rx="1.5" fill="{colour}" opacity="{opacity}"/>')
     return "\n".join(parts + ["</svg>\n"])
 
 
-def save(numbers, weekly, folder="assets"):
-    for theme in THEMES:
-        with open(os.path.join(folder, f"stats-{theme}.svg"), "w", encoding="utf-8") as f:
-            f.write(draw(theme, numbers, weekly))
+def save(numbers, weekly, path="assets/stats.svg"):
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(draw(numbers, weekly))
 
 
 if __name__ == "__main__":
