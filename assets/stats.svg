@@ -46,7 +46,7 @@
 <rect x="430.2" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
 <rect x="441.5" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
 <rect x="452.8" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
-<rect x="464.2" y="102.0" width="8.3" height="84.0" rx="1.5" fill="#0d9488"/>
+<rect x="464.2" y="102.0" width="8.3" height="84.0" rx="1.5" fill="#0d9488" opacity="1"/>
 <rect x="475.5" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
 <rect x="486.8" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
 <rect x="498.1" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
@@ -57,5 +57,5 @@
 <rect x="554.7" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
 <rect x="566.0" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
 <rect x="577.4" y="183.0" width="8.3" height="3.0" rx="1.5" fill="#737c87" opacity="0.4"/>
-<rect x="588.7" y="155.3" width="8.3" height="30.7" rx="1.5" fill="#0d9488"/>
+<rect x="588.7" y="155.3" width="8.3" height="30.7" rx="1.5" fill="#0d9488" opacity="1"/>
 </svg>
